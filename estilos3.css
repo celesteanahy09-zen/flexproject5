@@ -1,0 +1,227 @@
+
+:root {
+    --vino-oscuro: #4a0404;   
+    --burdeos: #800020;        
+    --granate-brillante: #a52a2a; 
+    --oro-suave: #d4af37;      
+    --crema-claro: #f8f4f4;    
+    --negro-ebano: #0a0505;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+   
+    background: radial-gradient(circle, #1a0202 0%, #0a0505 100%);
+    color: var(--crema-claro);
+    overflow-x: hidden;
+}
+
+
+.header-luxury {
+    height: 75vh;
+  
+    background: linear-gradient(rgba(74, 4, 4, 0.4), rgba(10, 5, 5, 0.8)), 
+                url('https://i.pinimg.com/736x/ec/ee/8a/ecee8a1e5d4f42232a1fb0cde3800c52.jpg');
+    background-size: cover;
+    background-position: center;
+    border-bottom: 2px solid var(--burdeos);
+}
+
+.hero-content h1 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: clamp(3rem, 10vw, 6rem);
+    letter-spacing: 12px;
+    text-transform: uppercase;
+    color: var(--crema-claro);
+    text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+}
+
+.hero-content p {
+    color: var(--oro-suave);
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.btn-luxury {
+    border: 1px solid var(--oro-suave);
+    background: transparent;
+    padding: 15px 40px;
+    text-decoration: none;
+    color: var(--oro-suave);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    transition: 0.5s ease;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.btn-luxury:hover {
+    background: var(--burdeos);
+    color: white;
+    border-color: var(--burdeos);
+    box-shadow: 0 0 20px rgba(128, 0, 32, 0.5);
+}
+
+/* Navbar Flexbox */
+.nav-luxury {
+    background: var(--negro-ebano);
+    padding: 20px 5%;
+    border-bottom: 1px solid var(--vino-oscuro);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo i {
+    color: var(--burdeos);
+    font-size: 1.8rem;
+}
+
+.menu-links a {
+    color: var(--crema-claro);
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.menu-links a:hover {
+    color: var(--oro-suave);
+}
+
+
+.galeria-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 5%;
+}
+
+.item-zapato {
+    flex: 1 1 350px;
+    max-width: 400px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    transition: 0.4s;
+}
+
+.item-zapato:hover {
+    border-color: var(--burdeos);
+    background: rgba(128, 0, 32, 0.1);
+}
+
+.img-wrapper {
+    overflow: hidden;
+    background-color: var(--vino-oscuro);
+    margin-bottom: 20px;
+    border: 1px solid #333;
+}
+
+.item-zapato img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: 1s ease;
+}
+
+.item-zapato:hover img {
+    transform: scale(1.08);
+}
+
+.detalles-lujo h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+    color: var(--crema-claro);
+}
+
+.price {
+    font-weight: 600;
+    color: var(--oro-suave);
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+
+.testimonios-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    background: var(--vino-oscuro);
+    padding: 80px 5%;
+    margin-top: 50px;
+}
+
+.test-card-luxury {
+    flex: 1 1 400px;
+    max-width: 500px;
+    padding: 50px;
+    background: var(--negro-ebano);
+    border: 1px solid var(--burdeos);
+    text-align: center;
+}
+
+.test-card-luxury i { 
+    color: var(--oro-suave); 
+    font-size: 1.5rem; 
+    margin-bottom: 15px;
+    display: block;
+}
+
+.test-card-luxury p {
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+
+.footer-luxury {
+    background: linear-gradient(135deg, var(--vino-oscuro) 0%, var(--negro-ebano) 100%);
+    padding: 80px 20px;
+    color: var(--crema-claro);
+    border-top: 2px solid var(--burdeos);
+}
+
+.footer-luxury h3 {
+    font-family: 'Bodoni Moda', serif;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--oro-suave);
+    margin-bottom: 20px;
+}
+
+.social-flex i { 
+    font-size: 1.5rem; 
+    margin: 0 15px;
+    color: var(--crema-claro);
+    transition: 0.3s;
+    cursor: pointer; 
+}
+
+.social-flex i:hover {
+    color: var(--oro-suave);
+    transform: translateY(-5px);
+}
+
+
+@media (max-width: 768px) {
+    .menu-links { display: none; }
+    .hero-content h1 { letter-spacing: 5px; font-size: 3rem; }
+    .item-zapato img { height: 350px; }
+}
